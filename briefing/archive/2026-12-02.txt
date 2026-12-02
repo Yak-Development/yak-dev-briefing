@@ -1,0 +1,29 @@
+DAILY BRIEFING — Wed Dec 2, 2026
+
+1. TOP PRIORITY
+
+Fiddletree "20 hours a week" — You have a pile of overdue weekly tickets (YAK-440 due 11/21, YAK-442 due 11/28, plus dozens more going back months). These are all still In Progress. You need to close out the completed ones ASAP so your board isn't a mess. Current week ticket YAK-443 is due Friday 12/5 — make sure you're tracking your hours.
+
+Bi-Weekly Invoice (YAK-441) — Due this Friday 12/4. Assess work across all projects and send invoices. YAK-438 (due 11/20) and every prior invoice ticket is also still open. Close the old ones.
+
+2. THIS WEEK
+
+Fiddletree: Hit your 20 hours by Friday. Close out YAK-443 on time.
+
+Yak Dev Company: Get invoices out by Friday. Done deal, no excuses.
+
+EZ Layaway: No due dates set on any of the 40+ tickets but they're all sitting in Todo. If you want to move this project forward this week, pick a starting point — probably YAK-379 (admin auth) and YAK-365 (scaffold Next.js) since everything else depends on them.
+
+3. BLOCKED / WAITING
+
+EZ Layaway tickets are all unassigned with no due dates or priorities. Nothing will move until you scope a timeline, assign work, and set priorities. Decision needed from you on when this project kicks off for real.
+
+4. LOW PRIORITY
+
+EZ Layaway has ~40 well-defined tickets ready to go (YAK-344 through YAK-386). Good backlog, just needs scheduling.
+
+ACTION ITEMS FOR TODAY:
+- Bulk close all past-due Fiddletree and invoice tickets that are done
+- Log Fiddletree hours toward this week's 20
+- Prep Friday invoice
+- Decide on EZ Layaway kickoff timing
