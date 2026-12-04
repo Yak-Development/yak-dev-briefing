@@ -1,29 +1,27 @@
-DAILY BRIEFING — Thu Dec 3, 2026
+DAILY BRIEFING — Friday, Dec 4, 2026
 
 1. TOP PRIORITY
 
-- Invoice send (YAK-441) due TOMORROW Dec 4. Get time tracked across all projects and prep invoices today so you can send first thing Friday.
-- Fiddletree 20hrs (YAK-443) due Sat Dec 5. Make sure you're on track for hours this week.
-- OVERDUE: YAK-442, 440, 439, 438, 437, 436, 435 and dozens more Fiddletree weekly tickets and invoice tickets still open going back to March. These need to be bulk closed or you've got a massive housekeeping problem in Linear.
+- YAK-441: Bi-weekly invoice send — DUE TODAY. Assess work across all projects and send invoices. Do this before end of day.
+- YAK-443: Fiddletree 20hrs/wk — due TOMORROW (Dec 5). Make sure you're hitting hours this week.
+- YAK-442: Fiddletree 20hrs/wk — was due Nov 28. OVERDUE. Close this out if the work was done, or flag it.
 
 2. THIS WEEK
 
-Fiddletree
-- Hit your 20 hours by Saturday (YAK-443)
-- Seriously consider closing all past Fiddletree weekly tickets that are done
+Fiddletree:
+- You have a pile of overdue weekly hour tickets (YAK-430 through YAK-442) all still "In Progress." If these are completed, close them. If not, you've got a tracking problem to clean up.
 
-Yak Dev Company
-- Send invoices tomorrow (YAK-441)
-- Close all past invoice tickets that were completed (YAK-438, 435, 432, etc.)
+Yak Dev Company:
+- Same story with old bi-weekly invoice tickets (YAK-435, 438, etc.) — all still "Todo" with past due dates. Either they were done and not closed, or invoices were missed. Reconcile this.
 
-EZ Layaway
-- 30+ tickets sitting in Todo, unassigned, no due dates, no priority. No action needed this week but this backlog needs grooming soon.
+EZ Layaway:
+- No due dates set, no assignees, no priorities on any of the 40+ tickets (YAK-344 to YAK-386). No action needed today but this backlog needs prioritization soon.
 
 3. BLOCKED / WAITING
 
-- Nothing technically blocked, but the EZ Layaway backlog is completely unstructured. No priorities, no assignees, no dates. If this project is active, it needs a planning session to sequence the work.
+- Nothing formally blocked, but the EZ Layaway project has zero ownership. Every ticket is unassigned with no priority. If this project is active, it needs a planning session to set priorities, assign work, and set dates.
 
 4. LOW PRIORITY
 
-- EZ Layaway tickets (YAK-344 through YAK-386) are all queued up and ready when you get to them. Foundation work (scaffolding, auth, schemas) should come first if/when you kick that off.
-- Clean up Linear. You have 50+ overdue tickets that are likely already done. A 15-min bulk close session would do wonders.
+- EZ Layaway backlog is well-scoped (admin dashboard, payment flows, marketing site, email system). It's ready for sprint planning whenever you're ready to kick it off.
+- Strongly recommend bulk-closing all completed Fiddletree and invoice tickets. Your board is noisy.
