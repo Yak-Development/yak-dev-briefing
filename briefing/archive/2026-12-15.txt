@@ -1,0 +1,29 @@
+DAILY BRIEFING — Tue Dec 15, 2026
+
+1. TOP PRIORITY
+
+Fiddletree "20 hours a week" — You have TEN overdue weekly issues (YAK-427 through YAK-445), dating back to September. YAK-445 was due Dec 12. These need to be closed out or you need to reconcile what's actually done. This is a mess in Linear.
+
+Bi-Weekly invoice send (YAK-441) — Due Dec 4, still Todo. OVERDUE. You missed an invoice cycle. Handle this today.
+
+2. THIS WEEK
+
+Fiddletree:
+- YAK-446 due Friday Dec 19. Current active week. Make sure you're tracking hours.
+
+Yak Dev Company:
+- YAK-444 invoice send due Friday Dec 18. Get project hours tallied and invoices prepped by Thursday at latest.
+
+3. BLOCKED / WAITING
+
+EZ Layaway — 33 issues sitting in Todo, all unassigned, no due dates, no priorities set. This project has zero momentum in Linear. If this is intentional (backlog grooming phase), fine. If not, someone needs to scope a sprint, assign work, and set dates. Your call on when this kicks off.
+
+4. LOW PRIORITY
+
+- Clean up Linear. You have ~20 overdue Fiddletree weekly tracking issues still marked In Progress. Either bulk-close the completed ones or update statuses. Right now your board is unreadable.
+- EZ Layaway backlog is well-structured (admin, customer portal, payments, emails, marketing site). Ready to go when you are.
+
+Action items for TODAY:
+1. Send overdue invoice (YAK-441)
+2. Close out old Fiddletree weeklies
+3. Log hours on YAK-446
