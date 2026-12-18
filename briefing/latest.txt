@@ -1,34 +1,24 @@
-DAILY BRIEFING — Thu Dec 17, 2026
+DAILY BRIEFING — Friday, Dec 18, 2026
 
 1. TOP PRIORITY
 
-- Invoice send (YAK-444) due TOMORROW Dec 18. Assess all project work and get invoices out. Don't let this slip into the weekend.
-- Fiddletree 20hrs (YAK-446) due Fri Dec 19. You're in the current week block — make sure hours are on track.
-
-OVERDUE — You have a pile of unclosed issues. 30+ Fiddletree "20 hours" tickets and 10+ invoice tickets dating back to March are still open. If these were done, close them out. The backlog is noisy.
+- YAK-444: Bi-weekly invoice send — DUE TODAY. Assess all project work and send invoices. Do this before end of day.
+- YAK-446: Fiddletree 20hrs/week — Due tomorrow (Sat). Wrap up this week's hours today since tomorrow is weekend.
+- YAK-445: Fiddletree 20hrs/week — Was due Dec 12. OVERDUE. Mark done or log what happened.
 
 2. THIS WEEK
 
-Fiddletree
-- Hit your 20hrs for the week ending Dec 19
-- Close out all past Fiddletree weekly tickets that are complete
+Fiddletree:
+- You have a pile of overdue weekly hour tickets (YAK-443 back through YAK-388). Every single one from March through Dec 5 is still "In Progress." Either bulk-close the completed ones or flag if hours were actually missed. This is a mess — needs a cleanup pass.
 
-Yak Dev Company
-- Send invoices by tomorrow (Dec 18)
-- Close all prior invoice tickets if already sent
-
-EZ Layaway
-- 25 open tickets, all unassigned, no priority, no due dates. No action needed this week unless you're planning a sprint. If so, start by assigning priority and dates to the foundational tickets (YAK-379 auth, YAK-365 scaffold, YAK-366 schemas).
+Yak Dev Company:
+- Same story with bi-weekly invoices (YAK-441 back through YAK-387). All still in "Todo" status. Close out the ones that were already sent.
 
 3. BLOCKED / WAITING
 
-Nothing externally blocked. The main blocker is backlog hygiene — hard to see what's real when 40+ completed recurring tasks are still open.
+EZ Layaway:
+- 33 tickets (YAK-347 through YAK-386) sitting in Todo, all unassigned, no priority, no due dates. Nothing is moving. If this project is active, it needs assignment and scheduling. If it's on hold, fine — but worth confirming with the client.
 
 4. LOW PRIORITY
 
-- EZ Layaway has a full feature backlog ready (YAK-347 through YAK-386). Well scoped but needs prioritization and scheduling when you're ready to kick that project off.
-
-ACTION ITEMS TODAY:
-1. Prep invoices for tomorrow
-2. Log Fiddletree hours
-3. Bulk close all completed past-due recurring tickets
+- Seriously consider automating the close-out of recurring Fiddletree and invoice tickets. Having 60+ overdue items creates noise and makes it impossible to see real problems. 10 minutes of cleanup now saves headaches later.
