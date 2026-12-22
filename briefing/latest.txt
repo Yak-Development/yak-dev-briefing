@@ -1,36 +1,31 @@
-DAILY BRIEFING — Mon Dec 21, 2026
+DAILY BRIEFING — Tue Dec 22, 2026
 
 ---
 
 1. TOP PRIORITY
 
-Overdue Fiddletree hours (YAK-446, due 12/19) — still In Progress. Close it out or log remaining hours TODAY.
+Fiddletree "20 hours a week" — YAK-446 was due Dec 19, YAK-445 due Dec 12, and every week before that back to March is still open and In Progress. You have a massive backlog of unclosed weekly tickets. Close out everything through last week NOW. YAK-448 is due Dec 26 — stay on track this week.
 
-Overdue invoice (YAK-444, due 12/18) — invoice was due last Friday. Send it now if you haven't already.
-
-Also: YAK-443, 445, and every Fiddletree/invoice ticket before them going back months are still open. You've got 30+ overdue issues piling up. Bulk-close everything that's actually done. Seriously — do this today, 10 minutes max.
+Bi-Weekly invoice — YAK-444 was due Dec 18 (last Friday). Still in Todo. Send that invoice today if you haven't already. Every prior bi-weekly invoice back to March is also still open. Close them all.
 
 ---
 
 2. THIS WEEK
 
-Fiddletree
-- YAK-448: 20 hrs due Sat 12/26. Get your hours in this week. Short week with holidays — plan accordingly.
+Fiddletree: Hit your 20 hrs for YAK-448 (due Sat Dec 26). Log and close all past weekly tickets.
 
-Yak Dev Company
-- YAK-447: Next invoice due 1/1. No action needed this week but keep it on radar.
+Yak Dev: Close out YAK-444 invoice. Next one (YAK-447) due Jan 1 — prep for it.
 
-EZ Layaway
-- 35 tickets (YAK-349 to 386) sitting in Todo, unassigned, no priority, no due dates. Nothing urgent but nothing's moving either. If you want progress before year-end, pick 2-3 foundational ones (YAK-365 scaffold, YAK-379 auth, YAK-366 schemas) and assign them this week.
+EZ Layaway: 35 tickets sitting in Todo, unassigned, no due dates, no priority set. No action needed this week but they need planning soon.
 
 ---
 
 3. BLOCKED / WAITING
 
-Nothing externally blocked — the blocker is you. The backlog of unclosed tickets is creating noise and making it impossible to see real status. Clean it up.
+Nothing externally blocked. The bottleneck is you — dozens of recurring tickets are open and unclosed. Decide: were these done and just not marked complete, or is there actual missed work? Clean up Linear so it reflects reality.
 
 ---
 
 4. LOW PRIORITY
 
-EZ Layaway has a full feature backlog ready to go (admin dashboard, payment flows, email system, analytics). Well-scoped but untouched. Good shape for January planning.
+EZ Layaway (YAK-349 through YAK-386) — full feature backlog ready to go. No urgency but worth scheduling a planning session in January to prioritize, assign, and set dates.
