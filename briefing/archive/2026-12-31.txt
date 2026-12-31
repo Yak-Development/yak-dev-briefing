@@ -1,0 +1,37 @@
+DAILY BRIEFING — Thu Dec 31, 2026
+
+—
+
+1. TOP PRIORITY
+
+- OVERDUE: YAK-447 "Bi-Weekly invoice send" due TOMORROW (Jan 1). It's a holiday — get invoices assessed and sent TODAY before end of business. Review all project work and fire these off.
+
+- OVERDUE: YAK-448 "20 hrs/wk" Fiddletree — due Dec 26, still In Progress. Close it out or log remaining hours NOW.
+
+- YAK-449 "20 hrs/wk" Fiddletree — due Jan 2. That's Friday. Make sure you're on track for this week's hours.
+
+- HOUSEKEEPING: You have 17 overdue "Bi-Weekly invoice send" tasks (YAK-390 thru YAK-444) all still in Todo. And 20+ overdue "20 hrs/wk" Fiddletree tasks still In Progress going back to March. Either bulk-close these or figure out what happened. This is a mess in Linear.
+
+—
+
+2. THIS WEEK
+
+Fiddletree: Hit your 20 hours for YAK-449 by Jan 2.
+
+Yak Dev: Invoices (YAK-447) — send today.
+
+EZ Layaway: No deadlines but 30+ tasks sitting in backlog with no assignee, no priority, no due dates. Needs a planning session in January.
+
+—
+
+3. BLOCKED / WAITING
+
+Nothing externally blocked. The main blocker is the massive backlog of unclosed issues cluttering your board.
+
+—
+
+4. LOW PRIORITY
+
+EZ Layaway has a full feature backlog ready (YAK-350 thru YAK-386) — admin dashboard, payment flows, marketing site, email system. All unassigned. When you're ready to kick that project off, the tickets are there.
+
+Action item for next week: Bulk-close all completed recurring tasks in Linear. Your board is unreadable right now.

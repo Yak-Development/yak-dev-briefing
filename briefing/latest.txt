@@ -1,26 +1,37 @@
-DAILY BRIEFING — Wed, Dec 30, 2026
+DAILY BRIEFING — Thu Dec 31, 2026
+
+—
 
 1. TOP PRIORITY
 
-YAK-448 — Fiddletree "20 hours a week" was due Dec 26. It's overdue. Close it out or update status today.
+- OVERDUE: YAK-447 "Bi-Weekly invoice send" due TOMORROW (Jan 1). It's a holiday — get invoices assessed and sent TODAY before end of business. Review all project work and fire these off.
 
-YAK-444 — Bi-weekly invoice (due Dec 18) still sitting in Todo. Same with YAK-441 (Dec 4), YAK-438 (Nov 20), and every invoice task going back months. You have 14 overdue invoice tasks. If these were actually sent, mark them done. If not, that's a problem.
+- OVERDUE: YAK-448 "20 hrs/wk" Fiddletree — due Dec 26, still In Progress. Close it out or log remaining hours NOW.
+
+- YAK-449 "20 hrs/wk" Fiddletree — due Jan 2. That's Friday. Make sure you're on track for this week's hours.
+
+- HOUSEKEEPING: You have 17 overdue "Bi-Weekly invoice send" tasks (YAK-390 thru YAK-444) all still in Todo. And 20+ overdue "20 hrs/wk" Fiddletree tasks still In Progress going back to March. Either bulk-close these or figure out what happened. This is a mess in Linear.
+
+—
 
 2. THIS WEEK
 
-Fiddletree
-- YAK-449 — 20 hrs/wk due Jan 2. That's Friday. Make sure hours are tracked and on pace.
-- YAK-447 — Bi-weekly invoice due Jan 1 (Thu). Prep invoice before the holiday.
+Fiddletree: Hit your 20 hours for YAK-449 by Jan 2.
 
-EZ Layaway
-- 37 tasks sitting in Todo, all unassigned, no due dates, no priority. No action needed this week but see Low Priority.
+Yak Dev: Invoices (YAK-447) — send today.
+
+EZ Layaway: No deadlines but 30+ tasks sitting in backlog with no assignee, no priority, no due dates. Needs a planning session in January.
+
+—
 
 3. BLOCKED / WAITING
 
-Nothing formally blocked, but the massive backlog of unclosed Fiddletree and invoice tasks is a housekeeping red flag. If a client or accountant ever audits this board it looks like nothing's been completed since March.
+Nothing externally blocked. The main blocker is the massive backlog of unclosed issues cluttering your board.
 
-Recommendation: Spend 15 min today bulk-closing all completed weekly hour and invoice tasks. Keep the board clean.
+—
 
 4. LOW PRIORITY
 
-EZ Layaway has 37 unassigned/unscheduled tasks (YAK-350 through YAK-386). When you're ready to kick that project off, they need priorities, assignments, and due dates. No rush until there's a start date.
+EZ Layaway has a full feature backlog ready (YAK-350 thru YAK-386) — admin dashboard, payment flows, marketing site, email system. All unassigned. When you're ready to kick that project off, the tickets are there.
+
+Action item for next week: Bulk-close all completed recurring tasks in Linear. Your board is unreadable right now.
